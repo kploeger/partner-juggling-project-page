@@ -137,3 +137,23 @@ pre.bibtex {
 .footer { background-color: #fafafa; padding: 2.5rem 1.5rem; }
 .footer .content { font-size: 0.85rem; color: #7a7a7a; }
 .footer a { color: #3273dc; }
+
+/* Award badge in the hero */
+.award-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.4em 0.95em;
+  border: 1px solid #ddc07a;
+  border-radius: 999px;
+  background: #fdf8ec;
+  color: #6d5a2a;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+}
+.award-badge .fa-award { color: #c79a3a; flex: none; }
+@media (max-width: 520px) {
+  .award-badge { font-size: 0.78rem; padding: 0.35em 0.75em; }
+}
